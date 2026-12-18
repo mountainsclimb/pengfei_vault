@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "大学物理下/第12章 静电场.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "第12章 静电场"
             }
           }
         ]
@@ -191,10 +191,12 @@
       "vault-caretaker:Open problems": false
     }
   },
-  "active": "f7ca644de15f153a",
+  "active": "710141811871d285",
   "lastOpenFiles": [
-    "大学物理下",
+    "大学物理下/00 总览与跨章对照.md",
+    "大学物理下/第22章 光的干涉.md.tmp.53104.8f6b15ec4347",
     "未命名.md",
+    "大学物理下",
     "assets/未命名/file-20261217235512294.png",
     "assets/未命名",
     "assets",
