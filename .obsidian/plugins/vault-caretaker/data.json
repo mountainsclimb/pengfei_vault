@@ -1,0 +1,53 @@
+{
+  "checkFixModes": {},
+  "checkMode": "Continuous",
+  "checkRunModes": {},
+  "checkSeverities": {},
+  "externalAttachmentLinkMode": "Report",
+  "externalUrlCacheHours": 24,
+  "externalUrlIgnorePatterns": [],
+  "externalUrlSeverities": {
+    "gone": "Error",
+    "moved": "Warning",
+    "needs-login": "Warning",
+    "not-checked": "Off",
+    "site-error": "Warning",
+    "unreachable": "Warning"
+  },
+  "externalUrlTimeoutInSeconds": 10,
+  "folderNoteFileNames": [
+    "!.md",
+    "index.md"
+  ],
+  "forbiddenCharacterReplacement": "-",
+  "forbiddenCharacterReplacements": [],
+  "ignoredPaths": [],
+  "isAutoRepairEnabled": true,
+  "isConsistentAttachmentsAndLinksImportAnswered": true,
+  "isExternalUrlCheckEnabled": false,
+  "maxVaultRootPathLength": 0,
+  "pathCompatibilityExcludePaths": [],
+  "pathCompatibilityPlatforms": [
+    "Windows"
+  ],
+  "pathEntrySyntaxVersion": 2,
+  "rememberedWindowsVaultRootPathLength": 23,
+  "reportPath": "problems-report.md",
+  "severityOverrides": [],
+  "sharedAttachmentPaths": [],
+  "shouldAddOriginalNameAsAlias": true,
+  "shouldCheckEveryPlatform": false,
+  "shouldCommitBulkOperations": false,
+  "shouldCreateNoteToPreserveOriginalName": false,
+  "shouldNormalizeUnicodeNames": true,
+  "shouldUseGitHistory": true,
+  "sidecarNoteNamePattern": "{{fileName}}.md",
+  "treatAsAttachmentExtensions": [
+    ".excalidraw.md"
+  ],
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "2.5.0"
+    }
+  }
+}
