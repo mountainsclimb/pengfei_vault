@@ -186,14 +186,18 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian42-brat:BRAT": false
     }
   },
   "active": "710141811871d285",
   "lastOpenFiles": [
+    "未命名.md",
+    "assets/未命名/file-20261217235512294.png",
+    "assets/未命名",
+    "assets",
     "file-20261217234028507.png",
     "file-20261217233946150.png",
-    "未命名.md",
     "新建 文本文档.txt"
   ]
 }
